@@ -1,4 +1,4 @@
-systemdvet
+/systemdvet
 *.exe
 *.out
 *.test
